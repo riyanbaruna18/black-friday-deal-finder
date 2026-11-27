@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="26 real Black Friday and Cyber Monday deals, checked at the store on 27 Nov 2026, with an honest verdict on each one.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">%</div>
+      <div>
+        <h1>Deal<span>Hound</span></h1>
+        <p class="tagline">Real Black Friday deals, checked at the store — no inflated was-prices.</p>
+      </div>
+    </div>
+    <p class="dates">Black Friday 2026 · <strong>Fri 27 Nov</strong> — Cyber Monday <strong>Mon 30 Nov</strong> · All prices checked <strong>27 Nov 2026</strong></p>
+    <div class="stats" id="stats-bar"></div>
+  </header>
+
+  <section class="toolbar" id="toolbar" aria-label="Find deals">
+    <div class="toolbar-row">
+      <input class="search" id="search" type="search" placeholder="Search a product or store — try “Dyson”, “TV”, “AirPods”…" aria-label="Search deals">
+      <select id="store-filter" aria-label="Filter by store"></select>
+      <select id="discount-filter" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="sort" aria-label="Sort deals">
+        <option value="discount-desc">Biggest discount first</option>
+        <option value="savings-desc">Biggest saving ($) first</option>
+        <option value="price-asc">Lowest price first</option>
+        <option value="price-desc">Highest price first</option>
+        <option value="newlow-first">New lows first</option>
+      </select>
+    </div>
+    <div class="chips" id="categories" role="group" aria-label="Filter by category"></div>
+    <div class="result-count" id="result-count"></div>
+  </section>
+
+  <main>
+    <div class="grid" id="deal-list"></div>
+    <div id="deal-detail" hidden></div>
+  </main>
+
+  <section class="method" aria-label="How deals are checked">
+    <h2>How a deal earns its badge</h2>
+    <p>Every deal on this page was found and checked on 27 Nov 2026, reading the price at the store or in a deals source that names the store. Each card says when its price was checked and where it was read.</p>
+    <ul>
+      <li><strong>NEW LOW</strong> — the lowest price seen on that listing, or the deepest cut in its class.</li>
+      <li><strong>STRONG DEAL</strong> — a genuinely big cut, 30% or more, with the saving to match.</li>
+      <li><strong>SOLID</strong> — a fair cut, worth a look but not a record.</li>
+      <li><strong>ROUTINE</strong> — a small cut, or a bundle saving only. Still listed, honestly labelled.</li>
+    </ul>
+    <p>Where the same product is cheaper at another store, the deal page says so. Prices change fast during Black Friday — the price at the store’s checkout is final.</p>
+  </section>
+
+  <footer class="foot">
+    DealHound is an independent deal finder built for Black Friday 2026. Store names and product names belong to their owners; links go to the stores themselves. Prices were checked 27 Nov 2026 and may have changed since.
+  </footer>
+</div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
